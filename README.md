@@ -1,5 +1,7 @@
 # BORDERLINE
 
+**Play daily:** https://borderline-daily.vercel.app
+
 A daily geography game styled like a SIGINT geo-intelligence terminal.
 
 Identify two neighboring countries from **only their shared land border** — always oriented North-up, with no coastlines or sea borders revealed initially.
